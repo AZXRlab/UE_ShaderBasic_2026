@@ -1,4 +1,0 @@
-[17588:16924:1127/085719.926:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[17588:16924:1127/085720.460:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[8280:25920:1127/085727.512:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-F39BA3BBA3F6FB4F4C7F126895AA5FF8 will be ignored
-[17588:16924:1127/101021.983:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.

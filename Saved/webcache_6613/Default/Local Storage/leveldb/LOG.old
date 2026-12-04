@@ -1,3 +1,5 @@
-2026/11/27-08:57:20.884 1e8c Reusing MANIFEST D:\Class_GameProject\UEProject\SH_teacher\Saved\webcache_6613\Default\Local Storage\leveldb/MANIFEST-000001
-2026/11/27-08:57:21.021 1e8c Recovering log #3
-2026/11/27-08:57:21.023 1e8c Reusing old log D:\Class_GameProject\UEProject\SH_teacher\Saved\webcache_6613\Default\Local Storage\leveldb/000003.log 
+2026/12/04-09:45:53.800 4988 Reusing MANIFEST D:\Class_GameProject\UEProject\SH_teacher\Saved\webcache_6613\Default\Local Storage\leveldb/MANIFEST-000001
+2026/12/04-09:45:54.004 4988 Recovering log #3
+2026/12/04-09:45:54.006 4988 Level-0 table #3: started
+2026/12/04-09:45:54.065 4988 Level-0 table #3: 58926 bytes OK
+2026/12/04-09:45:54.156 4988 Delete type=0 #3
